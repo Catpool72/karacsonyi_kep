@@ -3,6 +3,8 @@
 Fenyőágon lógó, tükröződő piros és aranyszínű üveggömb, mögöttük életlen (bokeh) karácsonyi fények,
 16 színű módban (128×240). Közben szól a Csendes éj. `10 PRINT USR(6659)` betöltő, automatikus indítás.
 
+▶️ **Videó:** https://youtu.be/KbGfh116Ivk
+
 **Kész fájl:** [`dist/karacsonyi_kep.cas`](dist/karacsonyi_kep.cas) (10 KB) · **Esc:** kilépés a BASIC-be
 
 | A TVC képernyőjén | Az eredeti render |
